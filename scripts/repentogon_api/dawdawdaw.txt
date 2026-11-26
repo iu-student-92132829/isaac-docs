@@ -1,0 +1,21 @@
+I have an idea for an isaac character, they're called the hermit, their starting trinket is wooden cross, the hermit can only spawn devil deals and not angel deals (opposite of bethany, if you play co-op with bethany it instead spawns a door to the 'I AM ERROR' room if a deal would appear).
+
+Every floor their hp is reset to 1 soul heart and all their active and passive items are cleared.
+Then they gain a random amount of passive items of each quality based on their "faith" (this decides your hp).
+The pool each item is from is randomly decided based on a distribution of the item pools of each passive item "offered" so far (it cannot give items of which ONE OF the pools is the devil deal/devil begger pool).
+The active item's quality is depending on their transformation, 0 at hermit, 4 at transcended (note that if by chance you roll schoolbag as a passive item you gain 2 random active items of that quality).
+
+When you touch an item it isn't given to you (you are unable to directly take items as this character ever unless it's a devil deal/devil beggar), instead a holy beam effect occurs on the pedestal and the item fades away as if it gets "offered up".
+(Each item is replaced with a generic 'offering' which is based on the underlying item's quality, each quality offering has different sprite/visuals. If you are in co-op the item is shown as the offering if the hermit is the closest to the pedestal otherwise the original item is shown so non-hermit characters can still take the original item (the hermit themselves can't). Rerolling rerolls the underlying item and therefore potentially also the offering if its quality changes.)
+This increases your "faith score" based on the quality of the offering.
+Devil deal/devil beggar items decrease your faith but are permanent and don't get rerolled or removed (not just if the item can spawn in the devil pool, only if the item comes from a devil deal or demon begger directly).
+
+The way you know your faith score is at specific levels of faith certain transformations happen:
+- You start as the hermit, quality 0 active items.
+- Then you get the "eremite" transformation which turns your 1 soul heart every floor into 1 red heart every floor for free.
+- Then you get the "ascending" transformation which additionally gives you permanent holy mantle.
+- Then you get the "ascended" transformation which additionally gives you permanent flight (angel wings, same costume as the seraphim transformation, internally counts as having it but the pop up won't show instead this mod's one does).
+- Then you get the "transcended" transformation which additionally gives you permanent sacred heart.
+(The transformation you get is decided and shown to you at the start of each floor through a pop up, so it might regress if you take high quality devil deal items, you lose the prior transformation's perks as they aren't re-applied)
+
+Hidden/story items are excluded.
