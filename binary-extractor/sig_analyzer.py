@@ -121,7 +121,7 @@ class AnalyzerContext:
         info = self.metatables_enum.get(mt_id)
         if info:
             return normalize_cpp_name(info["name"])
-        return f"Metatable#{mt_id}"
+        return "userdata"
 
     def resolve_class_key(self, key_va: int) -> Optional[str]:
         if key_va in self.class_key_map:
@@ -573,6 +573,19 @@ def analyze_cfunction(
                     elif fn == "lua_type":
                         idx = _val_as_int(read_arg(st, 1))
                         st.regs["eax"] = Val("lua_type", idx)
+                        if idx == -1 and "last_luaref_idx" in st.regs:
+                            lidx = _val_as_int(st.regs["last_luaref_idx"])
+                            if lidx and 1 <= lidx <= 20:
+                                get_param(lidx).required = False
+
+                    elif fn == "luaL_ref":
+                        if "last_pushvalue_idx" in st.regs:
+                            p_ref_idx = _val_as_int(st.regs["last_pushvalue_idx"])
+                            if p_ref_idx and 1 <= p_ref_idx <= 20:
+                                p = get_param(p_ref_idx)
+                                p.required = False
+                                st.regs["last_luaref_idx"] = Val("imm", p_ref_idx)
+                        st.regs["eax"] = Val("unknown")
 
                     elif fn == "lua_isinteger":
                         idx = _val_as_int(read_arg(st, 1))
@@ -600,18 +613,23 @@ def analyze_cfunction(
                             p.required = False
 
                     elif fn in ("lua_tointegerx", "lua_tonumberx", "lua_tolstring", "lua_toboolean"):
-                        idx = _val_as_int(read_arg(st, 1))
+                        arg1 = read_arg(st, 1)
+                        idx = _val_as_int(arg1)
+                        tmap = {
+                            "lua_tointegerx": "integer",
+                            "lua_tonumberx": "number",
+                            "lua_tolstring": "string",
+                            "lua_toboolean": "boolean",
+                        }
                         if idx and 1 <= idx <= 20:
-                            tmap = {
-                                "lua_tointegerx": "integer",
-                                "lua_tonumberx": "number",
-                                "lua_tolstring": "string",
-                                "lua_toboolean": "boolean",
-                            }
                             p = get_param(idx)
                             p.add_type(tmap[fn])
                             if has_gettop_guard or fn == "lua_toboolean":
                                 p.required = False
+                        elif arg1 and arg1.kind == "gettop" and depth < 2:
+                            p = get_param(1)
+                            p.add_type(tmap[fn])
+                            p.required = False
 
                     # ---- Return pushes ----
                     elif fn == "lua_pushnil":
@@ -647,6 +665,8 @@ def analyze_cfunction(
                                 pushed_types.pop()
                     elif fn == "lua_pushvalue":
                         p_idx = _val_as_int(read_arg(st, 1))
+                        if p_idx and 1 <= p_idx <= 20:
+                            st.regs["last_pushvalue_idx"] = Val("imm", p_idx)
                         if p_idx == 1 and owner_class:
                             pushed_types.append(normalize_cpp_name(owner_class))
                         elif p_idx is not None and p_idx < 0 and (-p_idx) <= len(pushed_types):
@@ -754,8 +774,14 @@ def analyze_cfunction(
                     elif hsum["kind"] == "helper":
                         # Check if edx holds a small constant stack index (LuaBridge Stack<T>::get passes L in ecx, idx in edx or arg 1)
                         edx_idx = _val_as_int(st.regs.get("edx"))
+                        luaref_idx = _val_as_int(st.regs.get("last_luaref_idx"))
                         for c_idx, c_types, c_opt, c_def in hsum["checks"]:
-                            target_idx = edx_idx if (edx_idx and 1 <= edx_idx <= 20 and c_idx == 1) else c_idx
+                            if c_idx == 1 and edx_idx and 1 <= edx_idx <= 20:
+                                target_idx = edx_idx
+                            elif c_idx == 1 and luaref_idx and 1 <= luaref_idx <= 20 and c_opt:
+                                target_idx = luaref_idx
+                            else:
+                                target_idx = c_idx
                             if 1 <= target_idx <= 20:
                                 p = get_param(target_idx)
                                 for t in c_types:
@@ -800,11 +826,12 @@ def analyze_cfunction(
     p1 = params_map.get(1)
     if p1 and owner_class:
         norm_owner = normalize_cpp_name(owner_class)
-        # Check if arg 1 checks owner_class (or Entity / GridEntity base class)
+        # Check if arg 1 checks owner_class (or Entity / EntityNPC / EntitySlot / GridEntity base class)
         if any(
             t == norm_owner
-            or (norm_owner.startswith("Entity") and t == "Entity")
+            or (norm_owner.startswith("Entity") and t in ("Entity", "EntityNPC", "EntitySlot"))
             or (norm_owner.startswith("GridEntity") and t == "GridEntity")
+            or (expect_method is True and t.startswith(("Entity", "GridEntity")) and norm_owner.startswith(("Entity", "GridEntity")))
             for t in p1.types
         ):
             is_method = True

@@ -5733,22 +5733,6 @@
           "source": "repentogon_added",
           "is_cfunction": true
         },
-        "CreateDropsFromExplosion": {
-          "name": "CreateDropsFromExplosion",
-          "params": [
-            {
-              "index": 1,
-              "type": "EntitySlot",
-              "optional": false
-            }
-          ],
-          "returns": [
-            "void"
-          ],
-          "va": "0x10117870",
-          "source": "repentogon_added",
-          "is_cfunction": true
-        },
         "Die": {
           "name": "Die",
           "params": [],
@@ -5964,22 +5948,6 @@
             "Shape"
           ],
           "va": "0x1018da00",
-          "source": "repentogon_added",
-          "is_cfunction": true
-        },
-        "GetDonationValue": {
-          "name": "GetDonationValue",
-          "params": [
-            {
-              "index": 1,
-              "type": "EntitySlot",
-              "optional": false
-            }
-          ],
-          "returns": [
-            "integer"
-          ],
-          "va": "0x10117990",
           "source": "repentogon_added",
           "is_cfunction": true
         },
@@ -6240,54 +6208,6 @@
           "source": "repentogon_added",
           "is_cfunction": true
         },
-        "GetPrizeCollectible": {
-          "name": "GetPrizeCollectible",
-          "params": [
-            {
-              "index": 1,
-              "type": "EntitySlot",
-              "optional": false
-            }
-          ],
-          "returns": [
-            "integer"
-          ],
-          "va": "0x101179d0",
-          "source": "repentogon_added",
-          "is_cfunction": true
-        },
-        "GetPrizeSprite": {
-          "name": "GetPrizeSprite",
-          "params": [
-            {
-              "index": 1,
-              "type": "EntitySlot",
-              "optional": false
-            }
-          ],
-          "returns": [
-            "Sprite"
-          ],
-          "va": "0x10117a10",
-          "source": "repentogon_added",
-          "is_cfunction": true
-        },
-        "GetPrizeType": {
-          "name": "GetPrizeType",
-          "params": [
-            {
-              "index": 1,
-              "type": "EntitySlot",
-              "optional": false
-            }
-          ],
-          "returns": [
-            "integer"
-          ],
-          "va": "0x10117a60",
-          "source": "repentogon_added",
-          "is_cfunction": true
-        },
         "GetShadowSize": {
           "name": "GetShadowSize",
           "params": [],
@@ -6295,22 +6215,6 @@
             "number"
           ],
           "va": "0x100d9de0",
-          "source": "repentogon_added",
-          "is_cfunction": true
-        },
-        "GetShellGameAnimationIndex": {
-          "name": "GetShellGameAnimationIndex",
-          "params": [
-            {
-              "index": 1,
-              "type": "EntitySlot",
-              "optional": false
-            }
-          ],
-          "returns": [
-            "integer"
-          ],
-          "va": "0x10117aa0",
           "source": "repentogon_added",
           "is_cfunction": true
         },
@@ -6354,70 +6258,6 @@
           "source": "vanilla",
           "member_ptr": "0x431460",
           "is_cfunction": false
-        },
-        "GetState": {
-          "name": "GetState",
-          "params": [
-            {
-              "index": 1,
-              "type": "EntitySlot",
-              "optional": false
-            }
-          ],
-          "returns": [
-            "integer"
-          ],
-          "va": "0x10117ae0",
-          "source": "repentogon_added",
-          "is_cfunction": true
-        },
-        "GetTimeout": {
-          "name": "GetTimeout",
-          "params": [
-            {
-              "index": 1,
-              "type": "EntitySlot",
-              "optional": false
-            }
-          ],
-          "returns": [
-            "integer"
-          ],
-          "va": "0x10117b20",
-          "source": "repentogon_added",
-          "is_cfunction": true
-        },
-        "GetTouch": {
-          "name": "GetTouch",
-          "params": [
-            {
-              "index": 1,
-              "type": "EntitySlot",
-              "optional": false
-            }
-          ],
-          "returns": [
-            "integer"
-          ],
-          "va": "0x10117b60",
-          "source": "repentogon_added",
-          "is_cfunction": true
-        },
-        "GetTriggerTimerNum": {
-          "name": "GetTriggerTimerNum",
-          "params": [
-            {
-              "index": 1,
-              "type": "EntitySlot",
-              "optional": false
-            }
-          ],
-          "returns": [
-            "integer"
-          ],
-          "va": "0x10117ba0",
-          "source": "repentogon_added",
-          "is_cfunction": true
         },
         "GetType": {
           "name": "GetType",
@@ -6766,16 +6606,6 @@
           "member_ptr": "0x8abf55",
           "is_cfunction": false
         },
-        "RandomCoinJamAnim": {
-          "name": "RandomCoinJamAnim",
-          "params": [],
-          "returns": [
-            "string"
-          ],
-          "va": "0x10117be0",
-          "source": "repentogon_added",
-          "is_cfunction": true
-        },
         "Remove": {
           "name": "Remove",
           "params": [],
@@ -7071,27 +6901,6 @@
           "source": "repentogon_added",
           "is_cfunction": true
         },
-        "SetDonationValue": {
-          "name": "SetDonationValue",
-          "params": [
-            {
-              "index": 1,
-              "type": "EntitySlot",
-              "optional": false
-            },
-            {
-              "index": 2,
-              "type": "integer",
-              "optional": false
-            }
-          ],
-          "returns": [
-            "void"
-          ],
-          "va": "0x10117c30",
-          "source": "repentogon_added",
-          "is_cfunction": true
-        },
         "SetFearCountdown": {
           "name": "SetFearCountdown",
           "params": [
@@ -7300,48 +7109,6 @@
           "source": "repentogon_added",
           "is_cfunction": true
         },
-        "SetPrizeCollectible": {
-          "name": "SetPrizeCollectible",
-          "params": [
-            {
-              "index": 1,
-              "type": "EntitySlot",
-              "optional": false
-            },
-            {
-              "index": 2,
-              "type": "integer",
-              "optional": false
-            }
-          ],
-          "returns": [
-            "void"
-          ],
-          "va": "0x10117c70",
-          "source": "repentogon_added",
-          "is_cfunction": true
-        },
-        "SetPrizeType": {
-          "name": "SetPrizeType",
-          "params": [
-            {
-              "index": 1,
-              "type": "EntitySlot",
-              "optional": false
-            },
-            {
-              "index": 2,
-              "type": "integer",
-              "optional": false
-            }
-          ],
-          "returns": [
-            "void"
-          ],
-          "va": "0x10117cb0",
-          "source": "repentogon_added",
-          "is_cfunction": true
-        },
         "SetShadowSize": {
           "name": "SetShadowSize",
           "params": [
@@ -7355,27 +7122,6 @@
             "void"
           ],
           "va": "0x100dc9e0",
-          "source": "repentogon_added",
-          "is_cfunction": true
-        },
-        "SetShellGameAnimationIndex": {
-          "name": "SetShellGameAnimationIndex",
-          "params": [
-            {
-              "index": 1,
-              "type": "EntitySlot",
-              "optional": false
-            },
-            {
-              "index": 2,
-              "type": "integer",
-              "optional": false
-            }
-          ],
-          "returns": [
-            "void"
-          ],
-          "va": "0x10117cf0",
           "source": "repentogon_added",
           "is_cfunction": true
         },
@@ -7497,90 +7243,6 @@
           "source": "vanilla",
           "member_ptr": "0x844300",
           "is_cfunction": false
-        },
-        "SetState": {
-          "name": "SetState",
-          "params": [
-            {
-              "index": 1,
-              "type": "EntitySlot",
-              "optional": false
-            },
-            {
-              "index": 2,
-              "type": "integer",
-              "optional": false
-            }
-          ],
-          "returns": [
-            "void"
-          ],
-          "va": "0x10117d30",
-          "source": "repentogon_added",
-          "is_cfunction": true
-        },
-        "SetTimeout": {
-          "name": "SetTimeout",
-          "params": [
-            {
-              "index": 1,
-              "type": "EntitySlot",
-              "optional": false
-            },
-            {
-              "index": 2,
-              "type": "integer",
-              "optional": false
-            }
-          ],
-          "returns": [
-            "void"
-          ],
-          "va": "0x10117d70",
-          "source": "repentogon_added",
-          "is_cfunction": true
-        },
-        "SetTouch": {
-          "name": "SetTouch",
-          "params": [
-            {
-              "index": 1,
-              "type": "EntitySlot",
-              "optional": false
-            },
-            {
-              "index": 2,
-              "type": "integer",
-              "optional": false
-            }
-          ],
-          "returns": [
-            "void"
-          ],
-          "va": "0x10117db0",
-          "source": "repentogon_added",
-          "is_cfunction": true
-        },
-        "SetTriggerTimerNum": {
-          "name": "SetTriggerTimerNum",
-          "params": [
-            {
-              "index": 1,
-              "type": "EntitySlot",
-              "optional": false
-            },
-            {
-              "index": 2,
-              "type": "integer",
-              "optional": false
-            }
-          ],
-          "returns": [
-            "void"
-          ],
-          "va": "0x10117df0",
-          "source": "repentogon_added",
-          "is_cfunction": true
         },
         "SetWaterClipFlags": {
           "name": "SetWaterClipFlags",
@@ -9516,13 +9178,7 @@
       "methods": {
         "GetTeleportationTimer": {
           "name": "GetTeleportationTimer",
-          "params": [
-            {
-              "index": 1,
-              "type": "EntityNPC",
-              "optional": false
-            }
-          ],
+          "params": [],
           "returns": [
             "integer"
           ],
@@ -9532,13 +9188,7 @@
         },
         "IsRedMode": {
           "name": "IsRedMode",
-          "params": [
-            {
-              "index": 1,
-              "type": "EntityNPC",
-              "optional": false
-            }
-          ],
+          "params": [],
           "returns": [
             "boolean"
           ],
@@ -9551,11 +9201,6 @@
           "params": [
             {
               "index": 1,
-              "type": "EntityNPC",
-              "optional": false
-            },
-            {
-              "index": 2,
               "type": "boolean",
               "optional": true
             }
@@ -9572,11 +9217,6 @@
           "params": [
             {
               "index": 1,
-              "type": "EntityNPC",
-              "optional": false
-            },
-            {
-              "index": 2,
               "type": "integer",
               "optional": false
             }
@@ -9593,22 +9233,17 @@
           "params": [
             {
               "index": 1,
-              "type": "EntityNPC",
+              "type": "integer",
               "optional": false
             },
             {
               "index": 2,
               "type": "integer",
-              "optional": false
-            },
-            {
-              "index": 3,
-              "type": "integer",
               "optional": true,
               "default": "0"
             },
             {
-              "index": 4,
+              "index": 3,
               "type": "boolean",
               "optional": true,
               "default": "false"
@@ -24741,7 +24376,246 @@
       "source": "repentogon_added",
       "is_global_namespace": false,
       "constructors": [],
-      "methods": {},
+      "methods": {
+        "CreateDropsFromExplosion": {
+          "name": "CreateDropsFromExplosion",
+          "params": [],
+          "returns": [
+            "void"
+          ],
+          "va": "0x10117870",
+          "source": "repentogon_added",
+          "is_cfunction": true
+        },
+        "GetDonationValue": {
+          "name": "GetDonationValue",
+          "params": [],
+          "returns": [
+            "integer"
+          ],
+          "va": "0x10117990",
+          "source": "repentogon_added",
+          "is_cfunction": true
+        },
+        "GetPrizeCollectible": {
+          "name": "GetPrizeCollectible",
+          "params": [],
+          "returns": [
+            "integer"
+          ],
+          "va": "0x101179d0",
+          "source": "repentogon_added",
+          "is_cfunction": true
+        },
+        "GetPrizeSprite": {
+          "name": "GetPrizeSprite",
+          "params": [],
+          "returns": [
+            "Sprite"
+          ],
+          "va": "0x10117a10",
+          "source": "repentogon_added",
+          "is_cfunction": true
+        },
+        "GetPrizeType": {
+          "name": "GetPrizeType",
+          "params": [],
+          "returns": [
+            "integer"
+          ],
+          "va": "0x10117a60",
+          "source": "repentogon_added",
+          "is_cfunction": true
+        },
+        "GetShellGameAnimationIndex": {
+          "name": "GetShellGameAnimationIndex",
+          "params": [],
+          "returns": [
+            "integer"
+          ],
+          "va": "0x10117aa0",
+          "source": "repentogon_added",
+          "is_cfunction": true
+        },
+        "GetState": {
+          "name": "GetState",
+          "params": [],
+          "returns": [
+            "integer"
+          ],
+          "va": "0x10117ae0",
+          "source": "repentogon_added",
+          "is_cfunction": true
+        },
+        "GetTimeout": {
+          "name": "GetTimeout",
+          "params": [],
+          "returns": [
+            "integer"
+          ],
+          "va": "0x10117b20",
+          "source": "repentogon_added",
+          "is_cfunction": true
+        },
+        "GetTouch": {
+          "name": "GetTouch",
+          "params": [],
+          "returns": [
+            "integer"
+          ],
+          "va": "0x10117b60",
+          "source": "repentogon_added",
+          "is_cfunction": true
+        },
+        "GetTriggerTimerNum": {
+          "name": "GetTriggerTimerNum",
+          "params": [],
+          "returns": [
+            "integer"
+          ],
+          "va": "0x10117ba0",
+          "source": "repentogon_added",
+          "is_cfunction": true
+        },
+        "RandomCoinJamAnim": {
+          "name": "RandomCoinJamAnim",
+          "params": [],
+          "returns": [
+            "string"
+          ],
+          "va": "0x10117be0",
+          "source": "repentogon_added",
+          "is_cfunction": true
+        },
+        "SetDonationValue": {
+          "name": "SetDonationValue",
+          "params": [
+            {
+              "index": 1,
+              "type": "integer",
+              "optional": false
+            }
+          ],
+          "returns": [
+            "void"
+          ],
+          "va": "0x10117c30",
+          "source": "repentogon_added",
+          "is_cfunction": true
+        },
+        "SetPrizeCollectible": {
+          "name": "SetPrizeCollectible",
+          "params": [
+            {
+              "index": 1,
+              "type": "integer",
+              "optional": false
+            }
+          ],
+          "returns": [
+            "void"
+          ],
+          "va": "0x10117c70",
+          "source": "repentogon_added",
+          "is_cfunction": true
+        },
+        "SetPrizeType": {
+          "name": "SetPrizeType",
+          "params": [
+            {
+              "index": 1,
+              "type": "integer",
+              "optional": false
+            }
+          ],
+          "returns": [
+            "void"
+          ],
+          "va": "0x10117cb0",
+          "source": "repentogon_added",
+          "is_cfunction": true
+        },
+        "SetShellGameAnimationIndex": {
+          "name": "SetShellGameAnimationIndex",
+          "params": [
+            {
+              "index": 1,
+              "type": "integer",
+              "optional": false
+            }
+          ],
+          "returns": [
+            "void"
+          ],
+          "va": "0x10117cf0",
+          "source": "repentogon_added",
+          "is_cfunction": true
+        },
+        "SetState": {
+          "name": "SetState",
+          "params": [
+            {
+              "index": 1,
+              "type": "integer",
+              "optional": false
+            }
+          ],
+          "returns": [
+            "void"
+          ],
+          "va": "0x10117d30",
+          "source": "repentogon_added",
+          "is_cfunction": true
+        },
+        "SetTimeout": {
+          "name": "SetTimeout",
+          "params": [
+            {
+              "index": 1,
+              "type": "integer",
+              "optional": false
+            }
+          ],
+          "returns": [
+            "void"
+          ],
+          "va": "0x10117d70",
+          "source": "repentogon_added",
+          "is_cfunction": true
+        },
+        "SetTouch": {
+          "name": "SetTouch",
+          "params": [
+            {
+              "index": 1,
+              "type": "integer",
+              "optional": false
+            }
+          ],
+          "returns": [
+            "void"
+          ],
+          "va": "0x10117db0",
+          "source": "repentogon_added",
+          "is_cfunction": true
+        },
+        "SetTriggerTimerNum": {
+          "name": "SetTriggerTimerNum",
+          "params": [
+            {
+              "index": 1,
+              "type": "integer",
+              "optional": false
+            }
+          ],
+          "returns": [
+            "void"
+          ],
+          "va": "0x10117df0",
+          "source": "repentogon_added",
+          "is_cfunction": true
+        }
+      },
       "static_methods": {},
       "properties": {},
       "operators": {},
@@ -24930,7 +24804,7 @@
           "name": "MakeMultidimensionalCopy",
           "params": [],
           "returns": [
-            "Metatable#0"
+            "userdata"
           ],
           "va": "0x10119130",
           "source": "repentogon_added",
@@ -28759,27 +28633,6 @@
           "source": "repentogon_added",
           "is_cfunction": true
         },
-        "TryUnlock": {
-          "name": "TryUnlock",
-          "params": [
-            {
-              "index": 2,
-              "type": "EntityPlayer",
-              "optional": false
-            },
-            {
-              "index": 3,
-              "type": "boolean",
-              "optional": false
-            }
-          ],
-          "returns": [
-            "void"
-          ],
-          "va": "0x1011b250",
-          "source": "repentogon_added",
-          "is_cfunction": true
-        },
         "Update": {
           "name": "Update",
           "params": [],
@@ -29402,7 +29255,29 @@
       "source": "repentogon_added",
       "is_global_namespace": false,
       "constructors": [],
-      "methods": {},
+      "methods": {
+        "TryUnlock": {
+          "name": "TryUnlock",
+          "params": [
+            {
+              "index": 2,
+              "type": "EntityPlayer",
+              "optional": false
+            },
+            {
+              "index": 3,
+              "type": "boolean",
+              "optional": false
+            }
+          ],
+          "returns": [
+            "void"
+          ],
+          "va": "0x1011b250",
+          "source": "repentogon_added",
+          "is_cfunction": true
+        }
+      },
       "static_methods": {},
       "properties": {},
       "operators": {},
@@ -33062,7 +32937,28 @@
         },
         "CountEntities": {
           "name": "CountEntities",
-          "params": [],
+          "params": [
+            {
+              "index": 1,
+              "type": "any",
+              "optional": true
+            },
+            {
+              "index": 2,
+              "type": "any",
+              "optional": true
+            },
+            {
+              "index": 3,
+              "type": "any",
+              "optional": true
+            },
+            {
+              "index": 4,
+              "type": "any",
+              "optional": true
+            }
+          ],
           "returns": [
             "integer"
           ],
@@ -33334,7 +33230,33 @@
           "source": "repentogon_modified",
           "is_cfunction": true,
           "vanilla_signature": {
-            "params": [],
+            "params": [
+              {
+                "index": 1,
+                "type": "any",
+                "optional": true
+              },
+              {
+                "index": 2,
+                "type": "any",
+                "optional": true
+              },
+              {
+                "index": 3,
+                "type": "any",
+                "optional": true
+              },
+              {
+                "index": 4,
+                "type": "any",
+                "optional": true
+              },
+              {
+                "index": 5,
+                "type": "any",
+                "optional": true
+              }
+            ],
             "returns": [
               "table"
             ],
@@ -33390,7 +33312,23 @@
           "source": "repentogon_modified",
           "is_cfunction": true,
           "vanilla_signature": {
-            "params": [],
+            "params": [
+              {
+                "index": 1,
+                "type": "any",
+                "optional": true
+              },
+              {
+                "index": 2,
+                "type": "any",
+                "optional": true
+              },
+              {
+                "index": 3,
+                "type": "any",
+                "optional": true
+              }
+            ],
             "returns": [
               "table"
             ],
@@ -34041,7 +33979,13 @@
         },
         "GetPlayer": {
           "name": "GetPlayer",
-          "params": [],
+          "params": [
+            {
+              "index": 1,
+              "type": "any",
+              "optional": true
+            }
+          ],
           "returns": [
             "EntityPlayer?"
           ],
@@ -34297,7 +34241,13 @@
         },
         "HasModData": {
           "name": "HasModData",
-          "params": [],
+          "params": [
+            {
+              "index": 1,
+              "type": "any",
+              "optional": true
+            }
+          ],
           "returns": [
             "boolean"
           ],
@@ -34354,7 +34304,13 @@
         },
         "LoadModData": {
           "name": "LoadModData",
-          "params": [],
+          "params": [
+            {
+              "index": 1,
+              "type": "any",
+              "optional": true
+            }
+          ],
           "returns": [
             "string"
           ],
@@ -34441,6 +34397,11 @@
           "name": "RegisterMod",
           "params": [
             {
+              "index": 1,
+              "type": "any",
+              "optional": true
+            },
+            {
               "index": 2,
               "type": "string",
               "optional": false
@@ -34461,7 +34422,13 @@
         },
         "RemoveModData": {
           "name": "RemoveModData",
-          "params": [],
+          "params": [
+            {
+              "index": 1,
+              "type": "any",
+              "optional": true
+            }
+          ],
           "returns": [
             "void"
           ],
@@ -34672,6 +34639,11 @@
         "SaveModData": {
           "name": "SaveModData",
           "params": [
+            {
+              "index": 1,
+              "type": "any",
+              "optional": true
+            },
             {
               "index": 2,
               "type": "string",

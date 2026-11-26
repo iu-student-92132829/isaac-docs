@@ -506,7 +506,9 @@ def extract_repentogon_api(game_dlls_dir: Path, libzhl_meta: Optional[dict] = No
                         mt_id = arg_int(1)
                         if mt_id is not None:
                             cname = mt_id_to_class(mt_id)
-                            current_mt_or_table = cname
+                            is_parent_val = bool(lua_stack_items and lua_stack_items[-1] == ("str", "__parent"))
+                            if not is_parent_val:
+                                current_mt_or_table = cname
                             lua_stack_items.append(("mt", cname))
 
                     elif fn == "luaL_newmetatable":
@@ -629,6 +631,8 @@ def extract_repentogon_api(game_dlls_dir: Path, libzhl_meta: Optional[dict] = No
                                             add_prop_to_class(cname, k_str, val_item[1], None)
                                         elif sub_k == "__propset":
                                             add_prop_to_class(cname, k_str, None, val_item[1])
+                            if lua_stack_items and lua_stack_items[-1][0] == "mt" and lua_stack_items[-1][1]:
+                                current_mt_or_table = lua_stack_items[-1][1]
 
                     elif fn == "lua_setmetatable":
                         if len(lua_stack_items) >= 2 and lua_stack_items[-1][0] == "table" and lua_stack_items[-2][0] == "table":
